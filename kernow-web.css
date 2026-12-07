@@ -1,0 +1,97 @@
+
+/* Page-wide settings */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f8fb;
+    color: #1d2b36;
+}
+
+/* Header banner across the top of the page */
+header {
+    background: #0b5f8a;
+    color: white;
+    padding: 20px 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Keep the main content a readable width */
+main {
+    max-width: 760px;
+    padding: 0 30px 30px;
+}
+
+/* Lay the three lesson cards out in a row */
+.cards {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    border: 2px solid #c9dce8;
+    border-radius: 8px;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+/* Highlight a card when the mouse is over it */
+.card:hover {
+    border-color: #0b5f8a;
+    background: #e8f3fa;
+}
+
+#lessonInfo {
+    font-style: italic;
+    min-height: 1.2em;
+}
+
+/* Line the form labels up in a column */
+label {
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+}
+
+input,
+select {
+    box-sizing: border-box;
+    width: 180px;
+    margin: 5px;
+    padding: 4px;
+}
+
+.buttons {
+    margin-left: 105px;
+}
+
+button {
+    padding: 6px 14px;
+    margin-right: 5px;
+}
+
+/* A red border on any box with a problem */
+.error {
+    border: 2px solid red;
+}
+
+/* Error messages - pre-line makes each \n start a new line */
+#errors {
+    color: #b00020;
+    white-space: pre-line;
+}
+
+/* The booking summary, shown once a booking is valid */
+#summary {
+    white-space: pre-line;
+}
+
+.confirmed {
+    background: #e6f4ea;
+    border-left: 5px solid #1e8e3e;
+    padding: 10px 15px;
+}

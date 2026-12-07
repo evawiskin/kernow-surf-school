@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <title>Kernow Surf School - Book a Lesson</title>
+    <link rel="stylesheet" href="kernow-web.css">
+    <script src="kernow-web.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Kernow Surf School</h1>
+        <p>Learn to surf on Cornwall's best beaches.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Our Lessons</h2>
+
+            <div class="cards">
+
+                <div class="card" id="cardGroup">
+                    <h3>Group</h3>
+                    <p>£35 per person</p>
+                </div>
+
+                <div class="card" id="cardPrivate">
+                    <h3>Private</h3>
+                    <p>£65 per person</p>
+                </div>
+
+                <div class="card" id="cardFamily">
+                    <h3>Family</h3>
+                    <p>£30 per person</p>
+                </div>
+
+            </div>
+
+            <p id="lessonInfo">Hover over a lesson to find out more.</p>
+        </section>
+
+        <section>
+            <h2>Book a Lesson</h2>
+
+            <!-- novalidate - our JavaScript does the checking -->
+            <form id="bookingForm" novalidate>
+
+                <div>
+                    <label for="name">Full name:</label>
+                    <input type="text" id="name">
+                </div>
+
+                <div>
+                    <label for="lesson">Lesson:</label>
+                    <select id="lesson">
+                        <option value="">-- Choose --</option>
+                        <option value="group">Group</option>
+                        <option value="private">Private</option>
+                        <option value="family">Family</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="people">People:</label>
+                    <input type="number" id="people" value="1">
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Book</button>
+                    <button type="reset">Reset</button>
+                </div>
+
+            </form>
+
+            <p id="errors"></p>
+            <p id="summary"></p>
+
+        </section>
+    </main>
+
+</body>
+</html>
